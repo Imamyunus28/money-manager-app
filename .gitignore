@@ -1,0 +1,13 @@
+# React
+moneymanagerwebapp/node_modules/
+moneymanagerwebapp/build/
+
+# Spring Boot
+moneymanager/target/
+*.class
+
+# Ignore zip
+*.zip
+
+# OS files
+.DS_Store
